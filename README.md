@@ -46,7 +46,7 @@ make run [PLATFORM=simulator]
 
 # Acknowledgements
 - [EXOK](https://github.com/EXOK) to be more exact Noel Berry and Maddy Thorson. For creating Celeste Classic
-- [Lemon Sherbet](https://github.com/lemon32767) Who actually ported the game's code to C (I do not claim his code under this repo's license)
+- [Lemon Sherbet](https://github.com/lemon32767) Who actually ported the game's code to C (I do not claim her code under this repo's license)
 - [Riley0122](https://github.com/riley0122/) For making the template I used (~~MakeFile~~ + Necessary SDK components)
 - [Yaya.Cout](https://github.com/Yaya-Cout) For the frameLimiter's code and making storage.h
 - [Oignontom8283](https://github.com/Oignontom8283) For fixing a crash that could occur on N0115 and N0120 upon app exit
